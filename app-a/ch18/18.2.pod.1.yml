@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: 18-2-pod-1
+  name: 18-2-pod-1
+spec:
+  containers:
+  - image: busybox
+    name: 18-2-pod-1
+    resources:
+      requests:
+        memory: 250Mi
+        cpu: 0.5
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}

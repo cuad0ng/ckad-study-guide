@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: pod-with-less-cpu-resource-requirements
+  name: pod-with-less-cpu-resource-requirements
+  namespace: d92
+spec:
+  containers:
+  - image: nginx:1.23.4-alpine
+    name: pod-with-less-cpu-resource-requirements
+    resources:
+      requests:
+        cpu: 350m
+      limits:
+        cpu: 400m
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}

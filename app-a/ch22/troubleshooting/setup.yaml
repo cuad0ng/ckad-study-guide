@@ -57,4 +57,4 @@ spec:
               service:
                 name: nginx
                 port:
-                  number: 3333
+                  number: 9999
